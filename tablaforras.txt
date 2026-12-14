@@ -1,0 +1,31 @@
+<table>
+  <tr>
+    <td>Elnevezés</td>
+  </tr>
+  <tr>
+    <td>Magyar név</td>
+    <td>Vörös vércse</td>
+  </tr> 
+  <tr>
+    <td>Tudományos név</td>
+    <td>Falco tinnunculus</td>
+  </tr>
+  <tr>
+    <td>Angol név</td>
+    <td>Common Kestrel</td>
+  </tr> 
+  <tr>
+    <td>Rendszertan</td>
+  </tr>
+  <tr>
+    <td>Rend</td>
+    <td>Sólyomalakúak Falconiformes</td>
+  </tr>
+  <tr>
+    <td>Család</td>
+    <td>Sólyomfélék Falconidae</td>
+  </tr> 
+  <tr>
+    <td>Védelem</td>
+  </tr>
+ </table> 
